@@ -28,11 +28,9 @@ AI-SOC-triage/
 ```
 ## Kom igång lokalt
 
-### Testad miljö & förkrav
-Projektet är utvecklat och verifierat i följande miljö:
-* **Python:** 3.14 (fungerar med Python 3.10+)
-* **Ollama:** vX.X.X *(fyll i från `ollama --version`)*
-* **Språkmodell:** `llama3.2:1b` (`temperature: 0.0`)
+### Förkrav
+* Python 3.10+
+* Ollama med modellen `llama3.2:1b` (`temperature: 0.0`)
 
 ### Installation och körning
 
